@@ -1,0 +1,5 @@
+
+spotipy==2.26.0
+Flask
+requests
+Pillow
